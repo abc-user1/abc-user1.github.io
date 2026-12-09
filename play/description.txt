@@ -1,0 +1,9 @@
+Google Play 개발자 페이지 소개 문구 (각 140자 이하)
+
+[한국어] (104자)
+YPBB는 취미로 작은 앱과 게임을 만드는 개인 개발자입니다. 지금은 픽셀 아트 방치형 RPG 기묘한 용사단을 만들고 있어요. 문의는 kororo145@gmail.com으로 보내 주세요.
+
+[English] (134 chars)
+YPBB is a hobby developer making small apps and games. Now working on Odd Heroes, a pixel-art idle RPG. Questions: kororo145@gmail.com
+
+Website: https://abc-user1.github.io/
